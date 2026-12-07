@@ -1,0 +1,2 @@
+-keep class com.gameturbopro.booster.** { *; }
+-keep class rikka.shizuku.** { *; }
